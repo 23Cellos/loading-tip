@@ -16,4 +16,8 @@ python3 main.py
 
 This writes `/output/entry.txt`.
 
+## License
+
+MIT (see LICENSE)
+
 Built by rizvianabella on make.fun.
